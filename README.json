@@ -1043,7 +1043,7 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-11-25T17:32:05Z",
-            "open_issues": 10,
+            "open_issues": 5,
             "owner": "katsaii",
             "repo": "catspeak-lang",
             "stars": 135,
@@ -2252,7 +2252,7 @@
             "id": 116295152,
             "language": "Game Maker Language",
             "license": "MIT",
-            "last_commit": "2026-10-30T18:14:39Z",
+            "last_commit": "2026-11-28T18:19:15Z",
             "open_issues": 32,
             "owner": "JujuAdams",
             "repo": "Scribble",
@@ -2467,8 +2467,8 @@
             "id": 499335934,
             "language": "Game Maker Language",
             "license": "MIT",
-            "last_commit": "2026-11-26T23:59:57Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-28T22:12:26Z",
+            "open_issues": 0,
             "owner": "Limekys",
             "repo": "LimeUI",
             "stars": 35,
@@ -5171,7 +5171,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T07:43:45.706Z",
+    "last_updated": "2026-11-29T07:21:19.746Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome libraries, snippets, guides, and projects for GameMaker.",
